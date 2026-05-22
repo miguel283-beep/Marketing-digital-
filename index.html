@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kw_Money</title>
+    <style>
+        /* --- Configurações Globais --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0d0d0d;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+            gap: 30px; /* Espaço entre os dois blocos */
+        }
+
+        /* --- Container Principal (Bloco do Perfil) --- */
+        .card {
+            background: linear-gradient(145deg, #141414, #080808);
+            border: 1px solid #222222;
+            border-radius: 24px;
+            padding: 40px 30px;
+            width: 100%;
+            max-width: 450px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7);
+        }
+
+        /* --- Imagem Circular (Perfil) --- */
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #e50914; 
+            box-shadow: 0 0 20px rgba(229, 9, 20, 0.3);
+            margin-bottom: 20px;
+        }
+
+        /* --- Textos --- */
+        .username {
+            font-size: 1.6rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            color: #ffffff;
+        }
+
+        .description {
+            font-size: 1.05rem;
+            color: #cccccc;
+            line-height: 1.6;
+            margin-bottom: 35px;
+        }
+
+        /* --- Botão de Destaque --- */
+        .cta-button {
+            display: block;
+            width: 100%;
+            padding: 16px;
+            background: linear-gradient(90deg, #e50914, #b20710);
+            color: #ffffff;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 5px 15px rgba(229, 9, 20, 0.4);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(229, 9, 20, 0.6);
+        }
+
+        /* --- Bloco do Carro de Luxo --- */
+        .car-card {
+            background: linear-gradient(145deg, #141414, #080808);
+            border: 1px solid #222222;
+            border-radius: 24px;
+            width: 100%;
+            max-width: 450px;
+            overflow: hidden; /* Garante que a imagem siga o arredondamento do card */
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7);
+        }
+
+        .car-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .car-card:hover .car-img {
+            transform: scale(1.03); /* Efeito sutil de zoom ao passar o mouse */
+        }
+
+        .car-caption {
+            padding: 20px;
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            color: #ffffff;
+            background-color: #111111;
+            border-top: 1px solid #222222;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWoskowgCaa2L0w2tq8TvlQe6-vHP1m7rg0A&s" alt="Kw_Money" class="profile-img">
+        <div class="username">Kw_Money</div>
+        <p class="description">
+            Se você só vive sem dinheiro é porque você nao quer porque eu consegui ter acesso a ebooks escondidos em sites que pode te ajudar a conseguir dinheiro então clica nesse botao aqui em baixo que eu vou te ajudar 😉
+        </p>
+        <a href="https://pay.kiwify.com.br/xXqHQKA" target="_blank" class="cta-button">Quero Ter Acesso</a>
+    </div>
+
+    <div class="car-card">
+        <img src="https://imgs.search.brave.com/qK47VY_5Bkvm9b1EjxA8srjxudPCe6O0CpZpez5Nqa8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sYXJ0/ZS1kZXNpZ24uY29t/L3N0b3JaxXpBcHAv/bWVkaWEvZ2FsbGVy/eS9sYW1iby11cnVz/LXMvYmx1ZS1sYW1i/by11cnVzLXMtYWVy/b2tpdC53ZWJw" alt="Lamborghini Urus de Luxo" class="car-img">
+        <div class="car-caption">Consiga o seu primeiro carro de luxo</div>
+    </div>
+
+</body>
+</html>
